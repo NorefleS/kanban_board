@@ -1,0 +1,122 @@
+.kanbanBlock {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    width: 282px;
+    padding: 12px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+    background-color: #EBECF0;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.taskBlock::-webkit-scrollbar {
+    width: 12px;
+    background: #fff;
+}
+
+.taskBlock::-webkit-scrollbar-thumb {
+    width: 12px;
+    height: 52px;
+    background-color: #cbcbcb;
+    border-radius: 5px;
+}
+
+.taskBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 538px;
+    padding-right: 12px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.task {
+    max-width: 235px;
+    padding: 7px 8px 7px;
+    background: #fff;
+    border-radius: 5px;
+    box-sizing: border-box;
+    cursor: pointer;
+    word-wrap: break-word;
+}
+
+.kanbanBlock:nth-child(n+2) {
+    position: relative;
+}
+
+.task:hover {
+    background-color: #dedede;
+}
+
+.dropdownOn {
+    background-image: url("../Images/dropdown.svg");
+    background-repeat: no-repeat;
+    background-position: 205px;
+}
+
+.kanbanBlock:nth-child(n+2) > .taskBlock > .input {
+    background-image: url("../Images/dropdown.svg");
+    background-repeat: no-repeat;
+    background-position: 205px;
+}
+
+.input {
+    max-width: 235px;
+    min-height: 35px;
+    padding-left: 13px;
+    padding-bottom: 7px;
+    padding-right: 35px;
+    outline-style: none;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.addTaskBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 80px;
+    height: 29px;
+    padding: 0;
+    color: #5e6c84;
+    background-color: #ebecf0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dropdown::-webkit-scrollbar {
+    width: 12px;
+    background: #fff;
+}
+
+.dropdown::-webkit-scrollbar-thumb {
+    width: 12px;
+    height: 52px;
+    background-color: #cbcbcb;
+    border-radius: 5px;
+}
+
+.dropdown {
+    flex-direction: column;
+    width: 235px;
+    min-height: 110px;
+    max-height: 110px;
+    overflow-y: auto;
+    padding: 8px;
+    background-color: #fff;
+    border: 1px solid black;
+    border-radius: 5px;
+    position: absolute;
+    bottom: -60px;
+    box-sizing: border-box;
+    z-index: 1;
+}

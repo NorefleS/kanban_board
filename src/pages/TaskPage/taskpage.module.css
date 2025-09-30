@@ -1,0 +1,80 @@
+.descriptionBlock {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    width: 1181px;
+    height: 542px;
+    padding: 22px 28px 22px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.textBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.taskName {
+    font-weight: 400;
+    font-size: 24px;
+    color: #000;
+}
+
+.description {
+    max-width: 621px;
+    max-height: 126px;
+    margin: 0;
+    font-weight: 400;
+    font-size: 18px;
+    word-wrap: break-word;
+    color: #000;
+}
+
+.textarea {
+    width: 621px;
+    height: 126px;
+    padding: 10px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+    border-radius: 5px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+.descriptionBtn {
+    width: 150px;
+    height: 50px;
+    padding: 0;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(0, 121, 191);
+    cursor: pointer;
+}
+
+.exit {
+    padding: 0;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 376px) {
+    .descriptionBlock {
+        width: 300px;
+        height: 300px;
+        padding: 20px;
+    }
+
+    .description {
+        max-width: 275px;
+    }
+
+    .textarea {
+        width: 275px;
+    }
+}

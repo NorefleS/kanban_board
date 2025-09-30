@@ -1,0 +1,26 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 55px;
+    padding: 17px 19px 17px 21px;
+    background-color: #0067a3;
+    box-sizing: border-box;
+}
+
+.footerBlock {
+    display: flex;
+    gap: 36px;
+}
+
+.footerSpan {
+    font-weight: 400;
+    font-size: 18px;
+    color: #fff;
+}
+
+@media (max-width: 376px) {
+    .footer {
+        display: none;
+    }
+}

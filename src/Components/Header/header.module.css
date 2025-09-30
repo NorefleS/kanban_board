@@ -1,0 +1,80 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 14px 8px 14px;
+    height: 55px;
+    background-color: #0067a3;
+    box-sizing: border-box;
+}
+
+.title {
+    font-weight: 400;
+    font-size: 28px;
+    color: #fff;
+}
+
+.profileBlock {
+    position: relative;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    
+}
+
+.active {
+    display: flex;
+}
+
+.inactive {
+    display: none;
+}
+
+.profileMenu {
+    flex-direction: column;
+    gap: 5px;
+    width: 134px;
+    height: 60px;
+    padding: 8px 7px 5px;
+    border-radius: 5px;
+    background-color: #fff;
+    position: absolute;
+    top: 50px;
+    right: 5px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.profileMenuBtn {
+    padding: 0;
+    font-weight: 400;
+    font-size: 14px;
+    text-align: left;
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.profileMenuBtn:hover {
+    background-color: rgb(10, 196, 247);
+}
+
+.profileMenuArrow {
+    top: -8px;
+    left: 87px;
+    position: absolute;
+}
+
+@media (max-width: 376px) {
+    .header {
+        width: 376px;
+        justify-content: end;
+    }
+
+    .title {
+        display: none;
+    }
+
+}

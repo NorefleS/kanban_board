@@ -1,0 +1,45 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    background-color: #0079bf;
+}
+
+.mainBlock {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 578px;
+    padding: 20px 50px 32px;
+}
+
+.mainRoute {
+    display: flex;
+    justify-content: center;
+    background-color: #0079bf;
+}
+
+@media (max-width: 376px) {
+    .main {
+        width: 376px;
+    }
+    
+    .mainBlock {
+        flex-direction: column;
+        gap: 50px;
+        height: auto;
+    }
+    
+    .mainRoute {
+        min-height: 453px;
+        height: auto;
+    }
+}
